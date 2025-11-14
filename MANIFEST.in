@@ -1,0 +1,4 @@
+include README.md
+include LICENCE
+include LICENSES_THIRD_PARTY
+recursive-include cpk *.py

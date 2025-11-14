@@ -1,0 +1,9 @@
+--------------------------------------------------
+Third party dependencies listed by License type
+[Format: name (Python module) - URL]
+--------------------------------------------------
+
+BSD 3-Clause License
+* Numpy (numpy) - https://github.com/numpy/numpy/blob/main/LICENSE.txt
+* Pandas (pandas) - https://github.com/pandas-dev/pandas/blob/5aba6659e422e985683cfb46c07c3364a02b6e5b/AUTHORS.md
+* LMFIT (lmfit) - https://github.com/lmfit/lmfit-py/blob/master/LICENSE
